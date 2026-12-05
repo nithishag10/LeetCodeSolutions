@@ -1,13 +1,14 @@
 class Solution {
     public int[] runningSum(int[] nums) {
-        int[] copy=new int[nums.length];
-        for(int i=0;i<nums.length;i++){
-            int sum=0;
-            for(int j=0;j<=i;j++){
-                sum=sum+nums[j];
-            }
-            copy[i]=sum;
+        int sum=0;
+        int left=0;
+        int right=0;
+        while(left<nums.length){
+            sum=sum+nums[right];
+            right++;
+            nums[left]=sum;
+            left++;
         }
-        return copy;
+        return nums;
     }
 }
