@@ -1,10 +1,12 @@
 class Solution {
     public int[] getConcatenation(int[] nums) {
-        int n=nums.length;
-        int[] copy=new int[2*n];
-        for(int i=0;i<n;i++){
-            copy[i]=nums[i];
-            copy[i+n]=nums[i];
+        int[] copy=new int[2*nums.length];
+        int x=0;
+        for (int i=0;i<2;i++){
+            for(int j=0;j<nums.length;j++){
+                copy[x]=nums[j];
+                x++;
+            }
         }
         return copy;
     }
