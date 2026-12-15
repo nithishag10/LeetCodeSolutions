@@ -15,6 +15,7 @@
 | [1732-find-the-highest-altitude](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1732-find-the-highest-altitude) |
 | [1920-build-array-from-permutation](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1929-concatenation-of-array) |
+| [2574-left-and-right-sum-differences](https://github.com/nithishag10/LeetCodeSolutions/tree/master/2574-left-and-right-sum-differences) |
 ## Two Pointers
 |  |
 | ------- |
@@ -24,6 +25,7 @@
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1732-find-the-highest-altitude) |
+| [2574-left-and-right-sum-differences](https://github.com/nithishag10/LeetCodeSolutions/tree/master/2574-left-and-right-sum-differences) |
 ## Simulation
 |  |
 | ------- |
