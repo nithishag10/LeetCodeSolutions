@@ -7,6 +7,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0027-remove-element) |
+| [0217-contains-duplicate](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0485-max-consecutive-ones) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -48,4 +49,12 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0344-reverse-string) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
