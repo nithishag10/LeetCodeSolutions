@@ -5,6 +5,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0027-remove-element) |
 | [0217-contains-duplicate](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0217-contains-duplicate) |
@@ -55,6 +56,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0217-contains-duplicate) |
 | [1207-unique-number-of-occurrences](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1207-unique-number-of-occurrences) |
 | [1512-number-of-good-pairs](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1512-number-of-good-pairs) |
