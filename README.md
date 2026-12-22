@@ -54,6 +54,7 @@
 | ------- |
 | [0344-reverse-string](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0387-first-unique-character-in-a-string) |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 ## Hash Table
 |  |
 | ------- |
@@ -62,6 +63,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1207-unique-number-of-occurrences](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1207-unique-number-of-occurrences) |
 | [1512-number-of-good-pairs](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1512-number-of-good-pairs) |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 ## Sorting
 |  |
 | ------- |
@@ -71,6 +73,7 @@
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1512-number-of-good-pairs](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1512-number-of-good-pairs) |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 ## Queue
 |  |
 | ------- |
