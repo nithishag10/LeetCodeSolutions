@@ -52,6 +52,7 @@
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
@@ -60,6 +61,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1207-unique-number-of-occurrences](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1207-unique-number-of-occurrences) |
 | [1512-number-of-good-pairs](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1512-number-of-good-pairs) |
@@ -68,6 +70,7 @@
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0242-valid-anagram) |
 ## Counting
 |  |
 | ------- |
