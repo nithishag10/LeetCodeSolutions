@@ -54,6 +54,7 @@
 | ------- |
 | [0242-valid-anagram](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0344-reverse-string) |
+| [0383-ransom-note](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 ## Hash Table
@@ -62,6 +63,7 @@
 | [0001-two-sum](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0242-valid-anagram) |
+| [0383-ransom-note](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1207-unique-number-of-occurrences](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1207-unique-number-of-occurrences) |
 | [1512-number-of-good-pairs](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1512-number-of-good-pairs) |
@@ -74,6 +76,7 @@
 ## Counting
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1512-number-of-good-pairs](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1512-number-of-good-pairs) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
