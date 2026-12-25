@@ -12,6 +12,7 @@
 | [0217-contains-duplicate](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0485-max-consecutive-ones) |
+| [0977-squares-of-a-sorted-array](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1207-unique-number-of-occurrences](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1207-unique-number-of-occurrences) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/nithishag10/LeetCodeSolutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -31,6 +32,7 @@
 | [0027-remove-element](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0344-reverse-string) |
+| [0977-squares-of-a-sorted-array](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -80,6 +82,7 @@
 | [0169-majority-element](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0242-valid-anagram) |
+| [0977-squares-of-a-sorted-array](https://github.com/nithishag10/LeetCodeSolutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Counting
 |  |
 | ------- |
